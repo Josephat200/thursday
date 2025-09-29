@@ -1,0 +1,163 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us - TECH.RICA</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f5f5f5;
+    }
+
+    .title-bar {
+      background-color: #003366;
+      padding: 20px;
+      text-align: center;
+      color: white;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    }
+
+    .title-bar h1 {
+      margin: 0;
+      font-size: 3em;
+    }
+
+    .nav-bar {
+      background-color: #0044cc;
+      display: flex;
+      justify-content: center;
+      padding: 15px 0;
+    }
+
+    .nav-bar a {
+      color: white;
+      text-decoration: none;
+      font-size: 1.1em;
+      font-weight: bold;
+      margin: 0 20px;
+      transition: color 0.3s ease;
+    }
+
+    .nav-bar a:hover {
+      color: #00ff99;
+      text-decoration: underline;
+    }
+
+    .contact-section {
+      padding: 40px;
+      margin: 20px;
+      background-color: white;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .contact-section h2 {
+      font-size: 2.5em;
+      color: #003366;
+      margin-bottom: 20px;
+    }
+
+    .address-section {
+      font-size: 1.2em;
+      color: #333;
+      margin-bottom: 20px;
+    }
+
+    .map-container {
+      margin-top: 20px;
+    }
+
+    iframe {
+      width: 100%;
+      height: 400px;
+      border: 0;
+    }
+
+    .contact-form {
+      margin-top: 40px;
+      background-color: #ffffff;
+      padding: 40px;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .contact-form h3 {
+      font-size: 2.2em;
+      color: #003366;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      font-size: 1em;
+    }
+
+    .contact-form button {
+      padding: 12px 24px;
+      background-color: #0044cc;
+      color: white;
+      font-size: 1.1em;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .contact-form button:hover {
+      background-color: #003366;
+    }
+  </style>
+</head>
+<body>
+  <div class="title-bar">
+    <h1>TECH.RICA</h1>
+    <div class="description">Innovative Technology for a Dynamic World</div>
+  </div>
+
+  <div class="nav-bar">
+    
+    <a href="#">CONTACT</a>
+
+  </div>
+
+  <div class="contact-section">
+    <h2>Contact Us</h2>
+    <div class="address-section">
+      <p><strong>Physical Address:</strong> 123 Tech Avenue, Silicon Valley, California, USA</p>
+      <p><strong>Email:</strong> contact@techrica.com</p>
+      <p><strong>Phone:</strong> 0797670230</p>
+    </div>
+
+    <div class="map-container">
+      <h3>Our Location</h3>
+      <!-- Google Maps Embed Code -->
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.315408797444!2d-122.08424908468898!3d37.42199977982533!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x808fba7b6c103d35%3A0x7395fbd720681d3a!2sGoogleplex!5e0!3m2!1sen!2sus!4v1582136097979!5m2!1sen!2sus" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+  </div>
+
+  <div class="contact-form">
+    <h3>Get in Touch</h3>
+    <p>If you have any inquiries or would like to reach out to us, please fill out the form below. Our team will get back to you as soon as possible.</p>
+    <form action="#" method="POST">
+      <label for="name">Your Name:</label>
+      <input type="text" id="name" name="name" placeholder="Enter your full name" required />
+
+      <label for="email">Email Address:</label>
+      <input type="email" id="email" name="email" placeholder="Enter your email address" required />
+
+      <label for="phone">Phone Number:</label>
+      <input type="text" id="phone" name="phone" placeholder="Enter your phone number" required />
+
+      <label for="message">Message:</label>
+      <textarea id="message" name="message" rows="4" placeholder="Write your message" required></textarea>
+
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+</body>
+</html>

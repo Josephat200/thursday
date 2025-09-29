@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Live Support Chat - TECH.RICA</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f5f5f5;
+    }
+
+    .chat-container {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      width: 300px;
+      height: 400px;
+      background-color: #fff;
+      border-radius: 10px;
+      box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+      display: none; /* Initially hidden */
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .chat-header {
+      background-color: #0044cc;
+      color: white;
+      padding: 10px;
+      text-align: center;
+      border-radius: 10px 10px 0 0;
+    }
+
+    .chat-body {
+      overflow-y: scroll;
+      flex-grow: 1;
+      padding: 10px;
+      height: 270px;
+    }
+
+    .chat-body .message {
+      margin-bottom: 10px;
+      padding: 8px;
+      border-radius: 5px;
+    }
+
+    .chat-body .message.customer {
+      background-color: #d8f8d8;
+      text-align: right;
+    }
+
+    .chat-body .message.support {
+      background-color: #e2e2e2;
+      text-align: left;
+    }
+
+    .chat-footer {
+      padding: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #f0f0f0;
+      border-radius: 0 0 10px 10px;
+    }
+
+    .chat-footer input {
+      width: 70%;
+      padding: 10px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+
+    .chat-footer button {
+      padding: 10px 15px;
+      background-color: #0044cc;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .chat-footer button:hover {
+      background-color: #003366;
+    }
+
+    .chat-footer input[type="file"] {
+      width: 20%;
+    }
+
+    .chat-toggle-button {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background-color: #0044cc;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 50%;
+      box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+      cursor: pointer;
+    }
+
+    .attachment-preview {
+      display: flex;
+      flex-direction: column;
+      margin-top: 10px;
+    }
+
+    .attachment-preview img {
+      max-width: 100px;
+      margin-bottom: 10px;
+    }
+
+    .attachment-preview span {
+      font-size: 0.9em;
+      color: #555;
+    }
+
+    /* Company Name Styling */
+    .company-name {
+      font-size: 24px;
+      font-weight: bold;
+      color: #0044cc;
+      text-align: center;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Company Name Section -->
+  <div class="company-name">TECH.RICA</div>
+
+  <div class="chat-container" id="chatContainer">
+    <div class="chat-header">Live Support</div>
+    <div class="chat-body" id="chatBody">
+      <!-- Messages will appear here -->
+    </div>
+    <div class="chat-footer">
+      <input type="text" id="chatInput" placeholder="Type your message..." />
+      <input type="file" id="fileInput" />
+      <button onclick="sendMessage()">Send</button>
+    </div>
+  </div>
+
+  <button class="chat-toggle-button" onclick="toggleChat()">💬</button>
+
+  <script>
+    let currentFile = null;
+
+    // Function to toggle the chat window visibility
+    function toggleChat() {
+      var chatContainer = document.getElementById('chatContainer');
+      if (chatContainer.style.display === 'none' || chatContainer.style.display === '') {
+        chatContainer.style.display = 'flex';
+      } else {
+        chatContainer.style.display = 'none';
+      }
+    }
+
+    // Function to handle file input change (preview file before sending)
+    document.getElementById('fileInput').addEventListener('change', function(event) {
+      const file = event.target.files[0];
+      if (file) {
+        currentFile = file;
+        previewAttachment(file);
+      }
+    });
+
+    // Function to display file preview
+    function previewAttachment(file) {
+      const previewContainer = document.createElement('div');
+      previewContainer.classList.add('attachment-preview');
+
+      const fileName = document.createElement('span');
+      fileName.textContent = file.name;
+      previewContainer.appendChild(fileName);
+
+      if (file.type.startsWith('image/')) {
+        const imgPreview = document.createElement('img');
+        imgPreview.src = URL.createObjectURL(file);
+        previewContainer.appendChild(imgPreview);
+      }
+
+      const chatFooter = document.querySelector('.chat-footer');
+      chatFooter.appendChild(previewContainer);
+    }
+
+    // Function to send message and display it in the chat body
+    function sendMessage() {
+      var chatInput = document.getElementById('chatInput');
+      var chatBody = document.getElementById('chatBody');
+      var message = chatInput.value.trim();
+
+      if (message !== '' || currentFile) {
+        // Display the customer's message
+        var customerMessage = document.createElement('div');
+        customerMessage.classList.add('message', 'customer');
+        customerMessage.textContent = message;
+        chatBody.appendChild(customerMessage);
+
+        // Attach file if available
+        if (currentFile) {
+          var fileMessage = document.createElement('div');
+          fileMessage.classList.add('message', 'customer');
+          fileMessage.textContent = `File: ${currentFile.name}`;
+          chatBody.appendChild(fileMessage);
+        }
+
+        // Clear the input fields
+        chatInput.value = '';
+        document.getElementById('fileInput').value = '';
+        currentFile = null;
+
+        // Simulate the support response (you can change this logic for a real live chat)
+        setTimeout(function() {
+          var supportMessage = document.createElement('div');
+          supportMessage.classList.add('message', 'support');
+          supportMessage.textContent = "Support: How can I assist you further?";
+          chatBody.appendChild(supportMessage);
+
+          // Scroll to the latest message
+          chatBody.scrollTop = chatBody.scrollHeight;
+        }, 1000);
+        
+        // Scroll to the latest message
+        chatBody.scrollTop = chatBody.scrollHeight;
+      }
+    }
+
+    // Prevent form submission on Enter key press (if needed)
+    document.getElementById('chatInput').addEventListener('keypress', function(e) {
+      if (e.key === 'Enter') {
+        e.preventDefault();
+        sendMessage();
+      }
+    });
+  </script>
+</body>
+</html>

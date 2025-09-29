@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/jpg" href="favicon.jpg" />
+  <title>TECH.RICA</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background-color: #f5f6fa;
+      color: #333;
+    }
+
+    /* Header / Title Bar */
+    .title-bar {
+      background-color: #003366;
+      padding: 25px 10px;
+      text-align: center;
+      color: white;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+    }
+
+    .title-bar h1 {
+      margin: 0;
+      font-size: 3em;
+      display: inline-flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .title-bar h1 img {
+      width: 65px;
+      height: 65px;
+      border-radius: 50%;
+      border: 2px solid white;
+    }
+
+    .description {
+      font-size: 1.2em;
+      margin-top: 8px;
+      color: #dcdcdc;
+    }
+
+    /* Navigation Bar */
+    .nav-bar {
+      background-color: #0044cc;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      padding: 15px 10px;
+      flex-wrap: wrap;
+    }
+
+    .nav-bar a {
+      color: white;
+      text-decoration: none;
+      font-size: 1.05em;
+      font-weight: bold;
+      transition: color 0.3s ease;
+    }
+
+    .nav-bar a:hover {
+      color: #ffcc00;
+    }
+
+    /* Dropdown Menus */
+    .dropdown {
+      position: relative;
+    }
+
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      background-color: #0044cc;
+      top: 100%;
+      left: 0;
+      min-width: 230px;
+      z-index: 1;
+      flex-direction: column;
+      border-radius: 0 0 6px 6px;
+      overflow: hidden;
+      box-shadow: 0 6px 12px rgba(0, 0, 0, 0.25);
+    }
+
+    .dropdown-content a {
+      padding: 12px 15px;
+      color: white;
+      text-align: left;
+      text-decoration: none;
+      display: block;
+      transition: background-color 0.3s ease;
+    }
+
+    .dropdown-content a:hover {
+      background-color: #0066ff;
+    }
+
+    .dropdown:hover .dropdown-content {
+      display: flex;
+    }
+
+    /* Image Gallery */
+    .image-gallery {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      padding: 50px 20px;
+      flex-wrap: wrap;
+      background-color: #fff;
+    }
+
+    .image-dropdown {
+      position: relative;
+      display: inline-block;
+      text-align: center;
+    }
+
+    .image-dropdown img {
+      width: 220px;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+      transition: transform 0.3s ease;
+    }
+
+    .image-dropdown:hover img {
+      transform: scale(1.05);
+    }
+
+    .image-dropdown-content {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 50%;
+      transform: translateX(-50%);
+      background-color: #0044cc;
+      color: white;
+      padding: 8px;
+      border-radius: 6px;
+      margin-top: 8px;
+      width: 90%;
+      font-size: 0.95em;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+    }
+
+    .image-dropdown:hover .image-dropdown-content {
+      display: block;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #003366;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <div class="title-bar">
+    <h1>
+      <img src="favicon.jpg" alt="TECH.RICA logo" />
+      TECH.RICA
+    </h1>
+    <div class="description">Innovative Technology for a Dynamic World</div>
+  </div>
+
+  <!-- Navigation -->
+  <div class="nav-bar">
+    <a href="#">HOME</a>
+
+    <div class="dropdown">
+      <a href="#">SERVICES</a>
+      <div class="dropdown-content">
+        <a href="#">Software Development</a>
+        <a href="#">IT Consulting</a>
+        <a href="#">Cybersecurity Services</a>
+        <a href="#">Cloud Services</a>
+        <a href="#">Data Analytics & Business Intelligence</a>
+        <a href="#">AI & Machine Learning</a>
+        <a href="#">Networking & IT Support</a>
+        <a href="#">UI/UX Design</a>
+        <a href="#">Blockchain Services</a>
+        <a href="#">IoT Solutions</a>
+        <a href="#">Digital Marketing & SEO</a>
+        <a href="#">E-commerce Development</a>
+      </div>
+    </div>
+
+    <div class="dropdown">
+      <a href="#">CONTACT</a>
+      <div class="dropdown-content">
+        <a href="#">Company Name</a>
+        <a href="#">Physical Address</a>
+        <a href="#">Phone Number</a>
+        <a href="#">Email Address</a>
+        <a href="CHART SUPPORT.html">Live Chat Support</a>
+        <a href="CUSTOMER SUPPORT/TICKET SYSTEM.html">Customer Support</a>
+        <a href="HELP CENTRE.html">FAQ / Help Center</a>
+      </div>
+    </div>
+
+    <div class="dropdown">
+      <a href="#">ABOUT US</a>
+      <div class="dropdown-content">
+        <a href="MISSION.html">Mission</a>
+        <a href="VISION.html">Vision</a>
+        <a href="FOUNDERS AND LEADERSHIP TEAM.html">Leadership</a>
+        <a href="CORE VALUES.html">Core Values</a>
+        <a href="TECHNOLOGY AND TOOLS USED.html">Technologies Used</a>
+        <a href="INDUSTRY SERVED.html">Industries Served</a>
+        <a href="PARTNERSHIP.html">Partnerships</a>
+        <a href="#">Awards</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Image Gallery -->
+  <div class="image-gallery">
+    <div class="image-dropdown">
+      <img src="favicon.jpg" alt="Image 1">
+      <div class="image-dropdown-content">TECH.RICA</div>
+    </div>
+    <div class="image-dropdown">
+      <img src="img 1.jpg" alt="Image 2">
+      <div class="image-dropdown-content">Meet Our Team</div>
+    </div>
+    <div class="image-dropdown">
+      <img src="img 2.jpg" alt="Image 3">
+      <div class="image-dropdown-content">Our Innovation</div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2025 TECH.RICA. All rights reserved.
+  </footer>
+</body>
+</html>

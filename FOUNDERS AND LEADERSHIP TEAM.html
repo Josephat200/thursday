@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Founders & Leadership Team - TECH.RICA</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f5f5f5;
+    }
+
+    .title-bar {
+      background-color: #003366;
+      padding: 20px;
+      text-align: center;
+      color: white;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    }
+
+    .title-bar h1 {
+      margin: 0;
+      font-size: 3em;
+    }
+
+    .nav-bar {
+      background-color: #0044cc;
+      display: flex;
+      justify-content: center;
+      padding: 15px 0;
+    }
+
+    .nav-bar a {
+      color: white;
+      text-decoration: none;
+      font-size: 1.1em;
+      font-weight: bold;
+      margin: 0 20px;
+      transition: color 0.3s ease;
+    }
+
+    .nav-bar a:hover {
+      color: #00ff99;
+      text-decoration: underline;
+    }
+
+    .team-section {
+      background-color: white;
+      padding: 40px;
+      margin: 20px;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .team-section h2 {
+      font-size: 2.5em;
+      color: #003366;
+    }
+
+    .team-member {
+      background-color: #e6f2ff;
+      padding: 20px;
+      margin: 20px 0;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .team-member h3 {
+      font-size: 2em;
+      color: #003366;
+    }
+
+    .team-member input, .team-member textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+
+    .team-member label {
+      font-size: 1.2em;
+      color: #003366;
+    }
+
+    .file-upload {
+      margin-top: 10px;
+    }
+
+    .contact-info-section {
+      background-color: #ffffff;
+      padding: 40px;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      margin: 20px 0;
+    }
+
+    .contact-info-section h3 {
+      font-size: 2em;
+      color: #003366;
+    }
+
+    .contact-info-section input {
+      width: 45%;
+      margin: 10px 2%;
+    }
+
+    .contact-info-section button {
+      padding: 10px 20px;
+      background-color: #0044cc;
+      color: white;
+      font-size: 1.1em;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .contact-info-section button:hover {
+      background-color: #003366;
+    }
+  </style>
+</head>
+<body>
+  <div class="title-bar">
+    <h1>TECH.RICA</h1>
+    <div class="description">Innovative Technology for a Dynamic World</div>
+  </div>
+
+  <div class="nav-bar">
+    
+    <a href="#">TEAM</a>
+  </div>
+
+  <div class="team-section">
+    <h2>Founders & Leadership Team</h2>
+
+    <!-- Team Member 1 -->
+    <div class="team-member">
+      <h3>Team Member 1</h3>
+      <form action="#" method="POST" enctype="multipart/form-data">
+        <label for="identity-file">Upload Your Identity Document (Max 5MB):</label>
+        <input type="file" id="identity-file" name="identity-file" accept=".pdf, .jpg, .png, .jpeg" required />
+        
+        <label for="signature">Sign (Digital Signature or Typed):</label>
+        <input type="text" id="signature" name="signature" placeholder="Your Signature" required />
+
+        <label for="profile-image">Upload Your Profile Image:</label>
+        <input type="file" id="profile-image" name="profile-image" accept="image/*" required />
+
+        <label for="bio">Tell us about yourself:</label>
+        <textarea id="bio" name="bio" rows="4" placeholder="Write a short bio about yourself"></textarea>
+
+        <div class="file-upload">
+          <label for="document-upload">Upload Your Documents (Max 5MB):</label>
+          <input type="file" id="document-upload" name="document-upload" accept=".doc,.docx,.pdf" max="5MB" required />
+        </div>
+
+        <div class="contact-info-section">
+          <h3>Contact Information</h3>
+          <label for="phone">Phone Number:</label>
+          <input type="text" id="phone" name="phone" placeholder="Phone Number" />
+
+          <label for="whatsapp">WhatsApp:</label>
+          <input type="text" id="whatsapp" name="whatsapp" placeholder="WhatsApp Account" />
+
+          <label for="email">Email Address:</label>
+          <input type="email" id="email" name="email" placeholder="Email Address" />
+
+          <label for="facebook">Facebook:</label>
+          <input type="text" id="facebook" name="facebook" placeholder="Facebook Profile URL" />
+
+          <label for="chat-link">Chat Link:</label>
+          <input type="text" id="chat-link" name="chat-link" placeholder="Link to your chat platform" />
+
+          <button type="submit">Submit</button>
+        </div>
+      </form>
+    </div>
+
+    <!-- Team Member 2 -->
+    <div class="team-member">
+      <h3>Team Member 2</h3>
+      <form action="#" method="POST" enctype="multipart/form-data">
+        <label for="identity-file">Upload Your Identity Document (Max 5MB):</label>
+        <input type="file" id="identity-file" name="identity-file" accept=".pdf, .jpg, .png, .jpeg" required />
+        
+        <label for="signature">Sign (Digital Signature or Typed):</label>
+        <input type="text" id="signature" name="signature" placeholder="Your Signature" required />
+
+        <label for="profile-image">Upload Your Profile Image:</label>
+        <input type="file" id="profile-image" name="profile-image" accept="image/*" required />
+
+        <label for="bio">Tell us about yourself:</label>
+        <textarea id="bio" name="bio" rows="4" placeholder="Write a short bio about yourself"></textarea>
+
+        <div class="file-upload">
+          <label for="document-upload">Upload Your Documents (Max 5MB):</label>
+          <input type="file" id="document-upload" name="document-upload" accept=".doc,.docx,.pdf" max="5MB" required />
+        </div>
+
+        <div class="contact-info-section">
+          <h3>Contact Information</h3>
+          <label for="phone">Phone Number:</label>
+          <input type="text" id="phone" name="phone" placeholder="Phone Number" />
+
+          <label for="whatsapp">WhatsApp:</label>
+          <input type="text" id="whatsapp" name="whatsapp" placeholder="WhatsApp Account" />
+
+          <label for="email">Email Address:</label>
+          <input type="email" id="email" name="email" placeholder="Email Address" />
+
+          <label for="facebook">Facebook:</label>
+          <input type="text" id="facebook" name="facebook" placeholder="Facebook Profile URL" />
+
+          <label for="chat-link">Chat Link:</label>
+          <input type="text" id="chat-link" name="chat-link" placeholder="Link to your chat platform" />
+
+          <button type="submit">Submit</button>
+        </div>
+      </form>
+    </div>
+
+    <!-- Team Member 3 -->
+    <div class="team-member">
+      <h3>Team Member 3</h3>
+      <form action="#" method="POST" enctype="multipart/form-data">
+        <label for="identity-file">Upload Your Identity Document (Max 5MB):</label>
+        <input type="file" id="identity-file" name="identity-file" accept=".pdf, .jpg, .png, .jpeg" required />
+        
+        <label for="signature">Sign (Digital Signature or Typed):</label>
+        <input type="text" id="signature" name="signature" placeholder="Your Signature" required />
+
+        <label for="profile-image">Upload Your Profile Image:</label>
+        <input type="file" id="profile-image" name="profile-image" accept="image/*" required />
+
+        <label for="bio">Tell us about yourself:</label>
+        <textarea id="bio" name="bio" rows="4" placeholder="Write a short bio about yourself"></textarea>
+
+        <div class="file-upload">
+          <label for="document-upload">Upload Your Documents (Max 5MB):</label>
+          <input type="file" id="document-upload" name="document-upload" accept=".doc,.docx,.pdf" max="5MB" required />
+        </div>
+
+        <div class="contact-info-section">
+          <h3>Contact Information</h3>
+          <label for="phone">Phone Number:</label>
+          <input type="text" id="phone" name="phone" placeholder="Phone Number" />
+
+          <label for="whatsapp">WhatsApp:</label>
+          <input type="text" id="whatsapp" name="whatsapp" placeholder="WhatsApp Account" />
+
+          <label for="email">Email Address:</label>
+          <input type="email" id="email" name="email" placeholder="Email Address" />
+
+          <label for="facebook">Facebook:</label>
+          <input type="text" id="facebook" name="facebook" placeholder="Facebook Profile URL" />
+
+          <label for="chat-link">Chat Link:</label>
+          <input type="text" id="chat-link" name="chat-link" placeholder="Link to your chat platform" />
+
+          <button type="submit">Submit</button>
+        </div>
+      </form>
+    </div>
+
+    <!-- Team Member 4 -->
+    <div class="team-member">
+      <h3>Team Member 4</h3>
+      <form action="#" method="POST" enctype="multipart/form-data">
+        <label for="identity-file">Upload Your Identity Document (Max 5MB):</label>
+        <input type="file" id="identity-file" name="identity-file" accept=".pdf, .jpg, .png, .jpeg" required />
+        
+        <label for="signature">Sign (Digital Signature or Typed):</label>
+        <input type="text" id="signature" name="signature" placeholder="Your Signature" required />
+
+        <label for="profile-image">Upload Your Profile Image:</label>
+        <input type="file" id="profile-image" name="profile-image" accept="image/*" required />
+
+        <label for="bio">Tell us about yourself:</label>
+        <textarea id="bio" name="bio" rows="4" placeholder="Write a short bio about yourself"></textarea>
+
+        <div class="file-upload">
+          <label for="document-upload">Upload Your Documents (Max 5MB):</label>

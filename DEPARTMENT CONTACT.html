@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Department Contacts - TECH.RICA</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f5f5f5;
+    }
+
+    .title-bar {
+      background-color: #003366;
+      padding: 20px;
+      text-align: center;
+      color: white;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    }
+
+    .title-bar h1 {
+      margin: 0;
+      font-size: 3em;
+    }
+
+    .nav-bar {
+      background-color: #0044cc;
+      display: flex;
+      justify-content: center;
+      padding: 15px 0;
+    }
+
+    .nav-bar a {
+      color: white;
+      text-decoration: none;
+      font-size: 1.1em;
+      font-weight: bold;
+      margin: 0 20px;
+      transition: color 0.3s ease;
+    }
+
+    .nav-bar a:hover {
+      color: #00ff99;
+      text-decoration: underline;
+    }
+
+    .contact-section {
+      padding: 40px;
+      margin: 20px;
+      background-color: white;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .contact-section h2 {
+      font-size: 2.5em;
+      color: #003366;
+      margin-bottom: 20px;
+    }
+
+    .department {
+      margin-bottom: 40px;
+    }
+
+    .department h3 {
+      font-size: 2.2em;
+      color: #003366;
+      margin-bottom: 10px;
+    }
+
+    .department p {
+      font-size: 1.2em;
+      color: #333;
+      margin: 5px 0;
+    }
+
+    .contact-form {
+      margin-top: 40px;
+      background-color: #ffffff;
+      padding: 40px;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .contact-form h3 {
+      font-size: 2.2em;
+      color: #003366;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      font-size: 1em;
+    }
+
+    .contact-form button {
+      padding: 12px 24px;
+      background-color: #0044cc;
+      color: white;
+      font-size: 1.1em;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .contact-form button:hover {
+      background-color: #003366;
+    }
+  </style>
+</head>
+<body>
+  <div class="title-bar">
+    <h1>TECH.RICA</h1>
+    <div class="description">Innovative technology for a dynamic world</div>
+  </div>
+
+  <div class="nav-bar">
+    <a href="#">DEPARTMENTS TEAM</a>
+  </div>
+
+  <div class="contact-section">
+    <h2>Department Contacts</h2>
+
+    <div class="department">
+      <h3>IT Support</h3>
+      <p><strong>Manager:</strong> John Doe</p>
+      <p><strong>Email:</strong> john.doe@techrica.com</p>
+      <p><strong>Phone:</strong> 0797670231</p>
+    </div>
+
+    <div class="department">
+      <h3>Sales</h3>
+      <p><strong>Manager:</strong> Jane Smith</p>
+      <p><strong>Email:</strong> jane.smith@techrica.com</p>
+      <p><strong>Phone:</strong> 0797670232</p>
+    </div>
+
+    <div class="department">
+      <h3>Customer Service</h3>
+      <p><strong>Manager:</strong> Mark Johnson</p>
+      <p><strong>Email:</strong> mark.johnson@techrica.com</p>
+      <p><strong>Phone:</strong> 0797670233</p>
+    </div>
+
+    <div class="department">
+      <h3>Human Resources</h3>
+      <p><strong>Manager:</strong> Sarah Lee</p>
+      <p><strong>Email:</strong> sarah.lee@techrica.com</p>
+      <p><strong>Phone:</strong> 0797670234</p>
+    </div>
+
+    <div class="department">
+      <h3>Technical Support</h3>
+      <p><strong>Manager:</strong> Michael Davis</p>
+      <p><strong>Email:</strong> michael.davis@techrica.com</p>
+      <p><strong>Phone:</strong> 0797670230</p>
+    </div>
+
+    <div class="contact-form">
+      <h3>General Inquiries</h3>
+      <p>If you have any questions or need assistance, feel free to reach out using the contact form below. Our team will get back to you as soon as possible.</p>
+      <form action="#" method="POST">
+        <label for="name">Your Name:</label>
+        <input type="text" id="name" name="name" placeholder="Enter your full name" required />
+
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email address" required />
+
+        <label for="phone">Phone Number:</label>
+        <input type="text" id="phone" name="phone" placeholder="Enter your phone number" required />
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" rows="4" placeholder="Write your message" required></textarea>
+
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+  </div>
+
+</body>
+</html>
